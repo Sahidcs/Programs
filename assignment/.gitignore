@@ -1,0 +1,23 @@
+﻿# Ignore everything at the repo root
+/*
+
+# Unignore these directories and their contents (track these folders)
+!/frontend/
+!/frontend/**
+
+!/backend/
+!/backend/**
+
+!/assignment/
+!/assignment/**
+
+# Keep .gitignore itself
+!.gitignore
+
+# Still ignore common untracked artifacts even inside the tracked folders
+node_modules/
+.vscode/
+*.log
+.env
+dist/
+build/
